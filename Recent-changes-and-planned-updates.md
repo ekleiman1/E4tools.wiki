@@ -1,4 +1,4 @@
-##Changes added in latest updates:
+## Changes added in latest updates
 ### March 4, 2019
 * Timestamp is now in milliseconds. 
 * First step in creating pipeline for raw acc data (one file per participant with X, Y, Z + timestamp + column for participant ID).
