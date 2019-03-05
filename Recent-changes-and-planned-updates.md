@@ -11,12 +11,12 @@ Changes added in latest updates:
 * Indicator of “likely bad” acc data (e.g., from when the band isn’t being worn), based off of EDA data (and maybe temperature)
 * Matching acc data around button presses (like we have now for EDA)
 
-## Temperature
-Pipeline for raw temp data (one file per participant + timestamp + column for participant ID) 
+### Temperature
+* Pipeline for raw temp data (one file per participant + timestamp + column for participant ID) 
 
-## BVP/HR
+### BVP/HR
 * Pipeline for BVP and HR data
 
-## Data Management 
+### Data Management 
 * Output to CSV files as well as RDS
 * Merge streams into one file going to make some v large files!
