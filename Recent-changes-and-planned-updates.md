@@ -18,4 +18,4 @@
 
 ### Data Management 
 * Output to CSV files as well as RDS
-* Merge streams into one file going to make some v large files!
+* Merge streams into one file (going to make some v large files!)
