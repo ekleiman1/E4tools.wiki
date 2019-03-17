@@ -1,4 +1,8 @@
 ## Changes added in latest updates
+
+### March 17, 2019
+The E4.Extras files, which require data from EDA part 1 now give an error, but do not crash when there is no EDA file for a given participant (e.g., because they were skipped during part 1). 
+
 ### March 4, 2019
 * Timestamp is now in milliseconds. 
 * First step in creating pipeline for raw acc data (one file per participant with X, Y, Z + timestamp + column for participant ID).
